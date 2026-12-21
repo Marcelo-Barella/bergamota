@@ -1,6 +1,6 @@
 export const siteContact = {
   email: 'marcelo.barella27@gmail.com',
-  linkedin: 'https://www.linkedin.com/in/marcelo-barella-29ba63234/',
+  linkedin: 'https://www.linkedin.com/in/marcelobarella/',
   github: 'https://github.com/Marcelo-Barella',
   twitter: 'https://x.com/bergamota_mb',
 } as const
