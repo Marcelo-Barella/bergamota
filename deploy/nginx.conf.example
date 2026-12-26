@@ -1,4 +1,4 @@
-# Example reverse proxy for bergamota.dev -> Docker on port 3027 (not 9885).
+# Example reverse proxy for mbarella.dev -> Docker on port 3027 (not 9885).
 # Use certbot for TLS or terminate TLS on a separate layer.
 
 upstream bergamota_upstream {
@@ -8,16 +8,16 @@ upstream bergamota_upstream {
 
 server {
     listen 80;
-    server_name bergamota.dev www.bergamota.dev;
-    return 301 https://bergamota.dev$request_uri;
+    server_name mbarella.dev www.mbarella.dev;
+    return 301 https://mbarella.dev$request_uri;
 }
 
 server {
     listen 443 ssl http2;
-    server_name bergamota.dev;
+    server_name mbarella.dev;
 
-    # ssl_certificate /etc/letsencrypt/live/bergamota.dev/fullchain.pem;
-    # ssl_certificate_key /etc/letsencrypt/live/bergamota.dev/privkey.pem;
+    # ssl_certificate /etc/letsencrypt/live/mbarella.dev/fullchain.pem;
+    # ssl_certificate_key /etc/letsencrypt/live/mbarella.dev/privkey.pem;
 
     location / {
         proxy_pass http://bergamota_upstream;
@@ -40,6 +40,6 @@ server {
 
 server {
     listen 443 ssl http2;
-    server_name www.bergamota.dev;
-    return 301 https://bergamota.dev$request_uri;
+    server_name www.mbarella.dev;
+    return 301 https://mbarella.dev$request_uri;
 }
