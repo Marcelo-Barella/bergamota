@@ -82,7 +82,6 @@
     "meetup": {
       "titleLine1": "Cursor",
       "titleLine2": "Meetup",
-      "subtitle": "Selected frames where Bergamota appears in the 2026-03-17 Cursor meetup.",
       "photos": {
         "1": {
           "alt": "Bergamota in a group conversation at the Cursor meetup"
@@ -107,7 +106,6 @@
     "cafeCursor": {
       "titleLine1": "Cafe Cursor",
       "titleLine2": "Florianópolis",
-      "subtitle": "Selected frames where Bergamota appears at Cafe Cursor Florianópolis.",
       "photos": {
         "1": {
           "alt": "Bergamota speaking with attendees at Cafe Cursor Florianópolis"
@@ -146,24 +144,6 @@
       "cursorSyncSubtitle": "Portable workspace",
       "tangerinaLabel": "03 / Discord & joy",
       "agenticLabel": "04 / Live web"
-    },
-    "how": {
-      "title": "The How.",
-      "step1": {
-        "num": "01",
-        "title": "Listen to the Static",
-        "body": "I start where others stop: in the noise. I look for the weird edge cases and the \"what if\" scenarios that most people ignore. That's where the magic lives."
-      },
-      "step2": {
-        "num": "02",
-        "title": "Break the Prototype",
-        "body": "If it doesn't break, it's not innovative enough. I push code and design until they fall apart, then I put them back together in a way that actually works for humans."
-      },
-      "step3": {
-        "num": "03",
-        "title": "Keep it Raw",
-        "body": "Perfect is boring. I leave the fingerprints. I want you to feel the intention behind every pixel and every line of code. Authenticity over polish."
-      }
     },
     "contact": {
       "titleLine1": "Ready to",

@@ -49,9 +49,6 @@ export function useShowcaseHomeGsap(root: Ref<HTMLElement | null>) {
         gsap.set(el.querySelectorAll('[data-gsap-project]'), { opacity: 1, x: 0, y: 0 })
         gsap.set(el.querySelectorAll('[data-gsap-project-tween]'), { opacity: 1, x: 0, y: 0 })
         gsap.set(el.querySelectorAll('[data-gsap-project-media] img'), { yPercent: 0, clearProps: 'transform' })
-        gsap.set(el.querySelectorAll('[data-gsap-how-step]'), { opacity: 1, y: 0 })
-        gsap.set(el.querySelectorAll('[data-gsap-how-num]'), { color: '#d97706', scale: 1 })
-        gsap.set(el.querySelectorAll('[data-gsap-how-title]'), { color: 'rgba(255,255,255,1)' })
         gsap.set(el.querySelectorAll('[data-gsap-contact] > *'), { opacity: 1, y: 0 })
         gsap.set(el.querySelectorAll('[data-gsap-section-head]'), { opacity: 1, x: 0 })
       }, el)
@@ -223,60 +220,6 @@ export function useShowcaseHomeGsap(root: Ref<HTMLElement | null>) {
             }
           }
         )
-      })
-
-      const how = el.querySelector('[data-gsap-how]')
-      if (how) {
-        const steps = how.querySelectorAll('[data-gsap-how-step]')
-        gsap.from(steps, {
-          scrollTrigger: { scroller, trigger: how, start: 'top 80%', toggleActions: 'play none none none' },
-          y: 48,
-          opacity: 0,
-          stagger: 0.22,
-          duration: 0.85,
-          ease: 'power2.out'
-        })
-      }
-
-      el.querySelectorAll('[data-gsap-how-step]').forEach((step) => {
-        const num = step.querySelector('[data-gsap-how-num]')
-        const title = step.querySelector('[data-gsap-how-title]')
-        if (num) {
-          gsap.fromTo(
-            num,
-            { color: 'rgba(217, 119, 6, 0.28)' },
-            {
-              color: '#d97706',
-              scale: 1.06,
-              transformOrigin: 'left center',
-              ease: 'none',
-              scrollTrigger: {
-                scroller,
-                trigger: step,
-                start: 'top 82%',
-                end: 'top 28%',
-                scrub: 0.65
-              }
-            }
-          )
-        }
-        if (title) {
-          gsap.fromTo(
-            title,
-            { color: 'rgba(255, 255, 255, 0.55)' },
-            {
-              color: 'rgba(255, 255, 255, 1)',
-              ease: 'none',
-              scrollTrigger: {
-                scroller,
-                trigger: step,
-                start: 'top 78%',
-                end: 'top 32%',
-                scrub: 0.7
-              }
-            }
-          )
-        }
       })
 
       const contact = el.querySelector('[data-gsap-contact]')
