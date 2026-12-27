@@ -117,7 +117,7 @@ export function useShowcaseHomeGsap(root: Ref<HTMLElement | null>) {
           { yPercent: 0, scale: 1.02 },
           {
             yPercent: 8,
-            scale: 1,
+            scale: 1.16,
             ease: 'none',
             scrollTrigger: {
               scroller,
