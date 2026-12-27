@@ -59,7 +59,7 @@
                 >
                 <div class="pointer-events-none absolute inset-0 z-10" aria-hidden="true">
                   <p
-                    class="showcase-hero-me-label font-editorial absolute left-[51%] top-[8%] w-max -translate-x-1/2 bg-[#1b1c1a] px-2.5 py-1.5 text-center text-[clamp(0.8rem,2.2vw,1.15rem)] font-semibold italic leading-tight text-white sm:top-[9%] md:left-[52%] md:top-[10%] md:px-3 md:py-2 md:text-[clamp(0.9rem,1.9vw,1.25rem)]"
+                    class="showcase-hero-me-label font-editorial absolute left-[51%] top-[12%] w-max -translate-x-1/2 bg-[#1b1c1a] px-2.5 py-1.5 text-center text-[clamp(0.8rem,2.2vw,1.15rem)] font-semibold italic leading-tight text-white sm:top-[13%] md:left-[52%] md:top-[14%] md:px-3 md:py-2 md:text-[clamp(0.9rem,1.9vw,1.25rem)]"
                   >
                     {{ t('home.hero.meLabel') }}
                   </p>
