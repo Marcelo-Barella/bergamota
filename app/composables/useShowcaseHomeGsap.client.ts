@@ -114,9 +114,9 @@ export function useShowcaseHomeGsap(root: Ref<HTMLElement | null>) {
       if (heroSection && heroImg) {
         gsap.fromTo(
           heroImg,
-          { yPercent: -7, scale: 1.05 },
+          { yPercent: 0, scale: 1.02 },
           {
-            yPercent: 7,
+            yPercent: 8,
             scale: 1,
             ease: 'none',
             scrollTrigger: {
