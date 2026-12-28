@@ -10,7 +10,6 @@ export const featuredHomeEvents: readonly HomeEvent[] = [
   {
     id: 'cursor-meetup',
     titlePartKeys: ['home.meetup.titleLine1', 'home.meetup.titleLine2'],
-    detailKey: 'home.meetup.subtitle',
   },
   {
     id: 'cafe-cursor',
@@ -30,7 +29,6 @@ export const moreHomeEvents: readonly HomeEvent[] = [
   {
     id: 'cafe-cursor-florianopolis',
     titlePartKeys: ['home.cafeCursor.titleLine1', 'home.cafeCursor.titleLine2'],
-    detailKey: 'home.cafeCursor.subtitle',
   },
 ]
 

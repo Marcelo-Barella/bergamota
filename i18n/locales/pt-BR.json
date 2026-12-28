@@ -82,7 +82,6 @@
     "meetup": {
       "titleLine1": "Cursor",
       "titleLine2": "Meetup",
-      "subtitle": "Quadros selecionados em que Bergamota aparece no meetup Cursor de 17/03/2026.",
       "photos": {
         "1": {
           "alt": "Bergamota em conversa em grupo no meetup Cursor"
@@ -107,7 +106,6 @@
     "cafeCursor": {
       "titleLine1": "Cafe Cursor",
       "titleLine2": "Florianópolis",
-      "subtitle": "Quadros selecionados em que Bergamota aparece no Cafe Cursor Florianópolis.",
       "photos": {
         "1": {
           "alt": "Bergamota falando com participantes no Cafe Cursor Florianópolis"
@@ -146,24 +144,6 @@
       "cursorSyncSubtitle": "Workspace portátil",
       "tangerinaLabel": "03 / Discord e diversão",
       "agenticLabel": "04 / Web ao vivo"
-    },
-    "how": {
-      "title": "O Como.",
-      "step1": {
-        "num": "01",
-        "title": "Ouvir o Ruído",
-        "body": "Começo onde outros param: no ruído. Procuro os casos estranhos e os \"e se\" que a maioria ignora. É aí que mora a mágica."
-      },
-      "step2": {
-        "num": "02",
-        "title": "Quebrar o Protótipo",
-        "body": "Se não quebra, não é inovador o bastante. Empurro código e design até desmontarem, depois remonto de um jeito que funciona de verdade para humanos."
-      },
-      "step3": {
-        "num": "03",
-        "title": "Manter Cru",
-        "body": "Perfeito é chato. Deixo as digitais. Quero que você sinta a intenção por trás de cada pixel e linha de código. Autenticidade em vez de polimento."
-      }
     },
     "contact": {
       "titleLine1": "Pronto para",

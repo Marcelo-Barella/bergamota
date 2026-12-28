@@ -58,30 +58,8 @@
                   decoding="async"
                 >
                 <div class="pointer-events-none absolute inset-0 z-10" aria-hidden="true">
-                  <svg
-                    class="showcase-hero-me-arrow absolute inset-0 h-full w-full"
-                    viewBox="0 0 100 100"
-                    fill="none"
-                    xmlns="http://www.w3.org/2000/svg"
-                    preserveAspectRatio="xMidYMid slice"
-                  >
-                    <path
-                      d="M50.2 10.8C57.4 13.8 56 18.4 52 20.6C47.4 23.2 54.2 25.8 48.4 28.4C42.8 30.8 51.2 33.2 48.6 35.6"
-                      stroke="#ea580c"
-                      stroke-width="0.52"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    />
-                    <path
-                      d="M44.4 32L48.6 35.6L50.6 30.2"
-                      stroke="#ea580c"
-                      stroke-width="0.52"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    />
-                  </svg>
                   <p
-                    class="showcase-hero-me-label font-editorial absolute left-[51%] top-[4%] w-max -translate-x-1/2 bg-[#1b1c1a] px-2.5 py-1.5 text-center text-[clamp(0.8rem,2.2vw,1.15rem)] font-semibold italic leading-tight text-white sm:top-[5%] md:left-[52%] md:top-[6%] md:px-3 md:py-2 md:text-[clamp(0.9rem,1.9vw,1.25rem)]"
+                    class="showcase-hero-me-label font-editorial absolute left-[51%] top-[8%] w-max -translate-x-1/2 bg-[#1b1c1a] px-2.5 py-1.5 text-center text-[clamp(0.8rem,2.2vw,1.15rem)] font-semibold italic leading-tight text-white sm:top-[9%] md:left-[52%] md:top-[10%] md:px-3 md:py-2 md:text-[clamp(0.9rem,1.9vw,1.25rem)]"
                   >
                     {{ t('home.hero.meLabel') }}
                   </p>
@@ -283,44 +261,6 @@
                 {{ t('common.seeTheStory') }}
               </NuxtLink>
             </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section
-      data-gsap-how-section
-      class="relative overflow-x-clip overflow-y-visible bg-[#1b1c1a] px-4 py-24 text-white sm:px-6 md:px-10 md:py-32"
-    >
-      <div class="relative z-10 mx-auto min-w-0 max-w-7xl">
-        <div data-gsap-section-head class="mb-24">
-          <h2
-            class="font-headline max-w-full text-[clamp(2.5rem,8vw+0.5rem,7rem)] font-black uppercase leading-[0.9] tracking-tighter"
-          >
-            {{ t('home.how.title') }}
-          </h2>
-        </div>
-        <div data-gsap-how class="grid grid-cols-1 gap-16 md:grid-cols-3">
-          <div data-gsap-how-step class="space-y-6 md:mt-20">
-            <div data-gsap-how-num class="text-8xl font-black text-[#d97706]/30">{{ t('home.how.step1.num') }}</div>
-            <h4 data-gsap-how-title class="text-3xl font-bold text-white/80">{{ t('home.how.step1.title') }}</h4>
-            <p class="leading-relaxed text-gray-400">
-              {{ t('home.how.step1.body') }}
-            </p>
-          </div>
-          <div data-gsap-how-step class="space-y-6">
-            <div data-gsap-how-num class="text-8xl font-black text-[#d97706]/30">{{ t('home.how.step2.num') }}</div>
-            <h4 data-gsap-how-title class="text-3xl font-bold text-white/80">{{ t('home.how.step2.title') }}</h4>
-            <p class="leading-relaxed text-gray-400">
-              {{ t('home.how.step2.body') }}
-            </p>
-          </div>
-          <div data-gsap-how-step class="space-y-6 md:mt-10">
-            <div data-gsap-how-num class="text-8xl font-black text-[#d97706]/30">{{ t('home.how.step3.num') }}</div>
-            <h4 data-gsap-how-title class="text-3xl font-bold text-white/80">{{ t('home.how.step3.title') }}</h4>
-            <p class="leading-relaxed text-gray-400">
-              {{ t('home.how.step3.body') }}
-            </p>
           </div>
         </div>
       </div>
