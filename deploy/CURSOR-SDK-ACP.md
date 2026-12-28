@@ -33,7 +33,7 @@ Last reviewed against Cursor public docs (Oct 2026). Re-check URLs before teachi
 | **Token usage** fields on ACP `session/update` | **Unconfirmed** | Not documented on https://cursor.com/docs/cli/acp — bergamota parses `usage` / `tokenUsage` if present and labels **estimate / não confirmado** |
 | Exact `sessionUpdate` enum for thinking / edits / tools | **Partially confirmed** | Docs show `agent_message_chunk`; thinking/tools seen in examples and integrations — treat additional kinds as **best-effort** in UI |
 
-## How bergamota.dev uses both
+## How mbarella.dev uses both
 
 - **SDK:** `POST /api/token-optimization/run` (local agent, `tools: []`), `POST /api/token-optimization/cloud-run` (cloud `repos: []`).
 - **ACP:** long-lived `agent acp` when `ACP_ENABLED=true` (Docker); SSE `GET /api/token-optimization/acp/events`; prompts `POST /api/token-optimization/acp/prompt`.
